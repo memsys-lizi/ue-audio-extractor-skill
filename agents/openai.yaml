@@ -1,0 +1,4 @@
+interface:
+  display_name: "UE Audio Extractor"
+  short_description: "Extract Unreal Engine pak music to WAV."
+  default_prompt: "Extract music from this Unreal Engine game install or .pak file."
